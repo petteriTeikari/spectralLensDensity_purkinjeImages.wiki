@@ -16,6 +16,15 @@ And with the increasing popularity of violet-pumped white LEDs (e.g. [SORAA Blue
 
 ***(A)** [Petteri Teikari (2012) PhD thesis](https://tel.archives-ouvertes.fr/file/index/docid/999326/filename/TH2012_Teikari_Petteri_ii.pdf) discussion, **(B)** [SORAA Bluefree/Zeroblue/Healthy](https://www.soraa.com/soraa-pro/technology/zeroblue.php) marketing material with the violet-pumped white LED, **(C)** Nichia's alternative ([Nichia Optisolis](https://www.nichia.co.jp/en/product/led_sp_optisolis.html)) to SORAA Zeroblue line. Along with the advertised "circadian protection", the violet-pumped LEDs give broader light spectrum, thus better color rendering as well*
 
+### Fluorescence
+
+You can use fluorescence to measure the blue light transmittance of the crystalline lens (_see below A_ by [Broendsted et al. 2011](http://dx.doi.org/10.1159%2F000323576)), or the crystalline lens fluorescence can just interfere with clinical retinal imaging as illustrated _below B_ ([Yung et al. 2016](https://doi.org/10.1186/s40942-016-0035-x))
+
+![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/fluorescence.png)
+
+***(A)** A schematic of the mechanism behind the Fluorotron Master for autofluorescence-based crystalline lens transmission measurement for circadian / non-image forming (NIF) photoreception studies ([Broendsted et al. 2011](http://dx.doi.org/10.1159%2F000323576)), **(B)** Excitation and emission spectra of common retinal imaging modalities. Fluorescein angiography and fundus autofluorescence operate in the blue–green spectra of visible light, while indocyanine green angiography (ICG) utilizes the infrared spectra. The crystalline lens, a common source of interference, has an emission peak similar to that of lipofuscin ([Yung et al. 2016](https://doi.org/10.1186/s40942-016-0035-x))*
+
+
 ### PSF of ocular media layers
 
 It would be interesting to have some estimate of the **point-spread-function (PSF)** of the different surfaces, as remember that (from [Navarro et al. 1986](https://doi.org/10.1364/JOSAA.3.000228)):
