@@ -94,7 +94,7 @@ You naturally have to take un-compensate this then in your analysis code, and us
 
 ##### Problem with the pupil constriction
 
-Increasing the corneal irradiance will cause for the pupil to constrict (PLR), possibly removing the Purkinje images behind the iris (i.e. 3rd and 4th Purkinje images). If you can do the full spectral sequence under 240 milliseconds, you should be able to avoid this though (_see below_)
+Increasing the corneal irradiance will cause for the pupil to constrict (PLR), possibly removing the Purkinje images behind the iris (i.e. 3rd and 4th Purkinje images). If you can do the full spectral sequence under **~240 milliseconds**, you should be able to avoid this though (_see below_)
 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/pupil_constriction_latency_PLR.png)
 
