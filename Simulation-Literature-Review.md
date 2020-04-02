@@ -42,7 +42,7 @@ Thus, qualitatively it is very hard to capture the 2nd and 3rd Purkinje Images, 
 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/ocularMediaParameters.png)
 
-***(A)** Scale model of the eye ([http://hyperphysics.phy-astr.gsu.edu/](http://hyperphysics.phy-astr.gsu.edu/hbase/vision/eyescal2.html)), **(B)** Main characteristics of Liou-Brennan model eye for each of the ocular surfaces [Pablo Benito Lopez, 2015](https://www.research.manchester.ac.uk/portal/en/theses/measuring-and-modelling-forward-light-scattering-in-the-human-eye(6bcbd5df-0e0b-428d-b250-30db2bb547fc).html).
+***(A)** Scale model of the eye ([http://hyperphysics.phy-astr.gsu.edu/](http://hyperphysics.phy-astr.gsu.edu/hbase/vision/eyescal2.html)), **(B)** Main characteristics of Liou-Brennan model eye for each of the ocular surfaces [Pablo Benito Lopez, 2015](https://www.research.manchester.ac.uk/portal/en/theses/measuring-and-modelling-forward-light-scattering-in-the-human-eye(6bcbd5df-0e0b-428d-b250-30db2bb547fc).html).*
 
 #### Zemax model with proper optomechanical alignment?
 
