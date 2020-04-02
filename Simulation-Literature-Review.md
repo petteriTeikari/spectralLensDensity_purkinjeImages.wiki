@@ -24,7 +24,6 @@ You can use fluorescence to measure the blue light transmittance of the crystall
 
 ***(A)** A schematic of the mechanism behind the Fluorotron Master for autofluorescence-based crystalline lens transmission measurement for circadian / non-image forming (NIF) photoreception studies ([Broendsted et al. 2011](http://dx.doi.org/10.1159%2F000323576)), **(B)** Excitation and emission spectra of common retinal imaging modalities. Fluorescein angiography and fundus autofluorescence operate in the blue–green spectra of visible light, while indocyanine green angiography (ICG) utilizes the infrared spectra. The crystalline lens, a common source of interference, has an emission peak similar to that of lipofuscin ([Yung et al. 2016](https://doi.org/10.1186/s40942-016-0035-x))*
 
-
 ### PSF of ocular media layers
 
 It would be interesting to have some estimate of the **point-spread-function (PSF)** of the different surfaces, as remember that (from [Navarro et al. 1986](https://doi.org/10.1364/JOSAA.3.000228)):
@@ -40,6 +39,10 @@ Thus, qualitatively it is very hard to capture the 2nd and 3rd Purkinje Images, 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/purkinjeSchematics.png)
 
 ***(A)** Purkinje schematic modified from [Cavero et al. 2017](http://doi.org/10.1152/advan.00068.2017) showing the "impedance discontinuities" (if you are an electrical engineer) / refractive index discontinuities (optics) which cause the reflections that we call Purkinje(-Samson) images after Jan Evangelista Purkinje, **(B)** Locations of the Purkinje images assuming the Le Grand theoretical eye model and a distance of 500 mm between the object and the eye (x is taken from the corneal apex). The author also included some simulated optical layout on Zemax if you have a license and the skills for it ([Pau Santos (2018)](https://upcommons.upc.edu/handle/2117/121192)), **(C)** Purkinje images (left) from healthy eye (top) with a cataract (middle) and eye with a corneal opacification (bottom), and the corresponding 3rd Purkinje Image (P3) and 4th Purkinje image (P4) intensity profiles (right). The values of P3 and P4 contrasts are also given ([Pau Santos (2018)](https://upcommons.upc.edu/handle/2117/121192)).*
+
+![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/ocularMediaParameters.png)
+
+***(A)** Scale model of the eye ([http://hyperphysics.phy-astr.gsu.edu/](http://hyperphysics.phy-astr.gsu.edu/hbase/vision/eyescal2.html)), **(B)** Main characteristics of Liou-Brennan model eye for each of the ocular surfaces [Pablo Benito Lopez, 2015](https://www.research.manchester.ac.uk/portal/en/theses/measuring-and-modelling-forward-light-scattering-in-the-human-eye(6bcbd5df-0e0b-428d-b250-30db2bb547fc).html).
 
 #### Zemax model with proper optomechanical alignment?
 
