@@ -89,6 +89,16 @@ _The 60 year old template lens should have as large as 2 log unit compensation i
 
 You naturally have to take un-compensate this then in your analysis code, and use multiple exposures (HDR) to acquire both 1st and 4th Purkinje image in the elderly without intensity saturation as their intensity difference is so large.
 
+##### Problem with the pupil constriction
+
+Increasing the corneal irradiance will cause for the pupil to constrict (PLR), possibly removing the Purkinje images behind the iris (i.e. 3rd and 4th Purkinje images). If you can do the full spectral sequence under 240 milliseconds, you should be able to avoid this though (_see below_)
+
+![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/pupil_constriction_latency_PLR.png)
+
+***(A)** A and B: the latencies of the pupillary responses for binocular and monocular presentation, respectively. • and —, data from the normal pupil; ○ and - - -, data collected for the response of the sympathectomized pupil to the same stimuli. Error bars represent SDs from the mean [Clarke et al. 2003](https://doi.org/10.1152/jn.01131.2002), **(B)** Determination of the onset of pupil contraction by using velocity and acceleration analysis. A single contraction phase of a pupil light reflex is shown, and superimposed are the velocity and acceleration (unfiltered traces are dashed). Only the velocity data have been additionally filtered (solid line). The portion of the velocity trace where maximum slope occurred is the time when the acceleration trace showed a well-defined trough, and this was the time when the onset of pupil contraction was defined (vertical line). [Bergamin and Kardon 2003](https://doi.org/10.1167/iovs.02-0468), **(C)** Series of linear correlations comparing the latency of the right and left pupils recorded simultaneously in one typical normal subject at multiple light intensities applied to the right and left eyes (eight repetitions per intensity and eye). In each panel, the linear correlation is shown for all 80 reflexes (open circles and dashed line) and also for the mean latency derived from each set of eight light reflexes at the five stimulus intensities applied to each eye (10 filled circles and solid line). Circles at data points with the same latency are superimposed. Four different data samples for the right versus left pupil latencies are shown: the video recording of data at 60-Hz (A), the 1000-Hz data derived from the photodiode (B), the interpolated data at 60 to 300 Hz (C), and the reduced 1000- to 58.8-Hz data (D). The correlation of latency between the right and left pupils was better when the eight reflexes for each stimulus intensity were averaged. [Bergamin and Kardon 2003](https://doi.org/10.1167/iovs.02-0468) *
+
+
+
 ### Limitations
 
 #### Lack of spatial map
