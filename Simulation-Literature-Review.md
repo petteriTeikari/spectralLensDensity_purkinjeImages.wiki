@@ -114,6 +114,16 @@ We really cannot get the crystalline lens density as a spatial map (as possible 
 
 The "need for >8-bit dynamic range increased the cost of the camera needed, thus some computational approaches are needed for "multiframe-HDR" probably and use of some embedded deep learning-"compatible" platform such as NVIDIA Nano / NVIDIA Xavier NX (see [define_camera_spectral_sensitivity.m](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/blob/37c7bdd0cd91462e6c85d4375b8289488a8eb66a/define_camera_spectral_sensitivity.m#L57) for some links to start your search)
 
+##### Multiframe acquisition with multiple exposure -> cheaper
+
+Might just be a lot easier to go with a cheap camera (even as cheap as the Raspberry Pi camera, see e.g. [Pagnutti et al. (2017)](https://doi.org/10.1117/1.JEI.26.1.013014); [Wilkes et al. (2016)](https://doi.org/10.3390/s16101649); [Bowman et al. 2019](https://arxiv.org/abs/1911.13295); and [Chen and Mukai 2017](https://dx.doi.org/10.1155%2F2017%2F4526243) for a fundus imaging example with Raspberry Pi), and acquire each wavelength at multiple exposures? 
+
+![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/raspberryPi_calibration.png)
+
+***(A)** [Pagnutti et al. (2017)](https://doi.org/10.1117/1.JEI.26.1.013014): "Laying the foundation to use Raspberry Pi 3 V2 camera module imagery for scientific and engineering purposes", **(B)** Wilkes et al. (2016)](https://doi.org/10.3390/s16101649): "Ultraviolet Imaging with Low Cost Smartphone Sensors: Development and Application of a Raspberry Pi-Based UV Camera", **(C)** [Bowman et al. 2019](https://arxiv.org/abs/1911.13295): "Flat-field and colour correction for the Raspberry Pi camera module".
+
+Each wavelength of course will then a lot longer, e.g. if you are now doing 15 ms per frame (e.g. at 60 fps) and using the typical "0 EV / -2EV / 2 EV" scheme, one wavelength would take 78.75 ms to acquire (15 ms / 3.75 ms / 60 ms). And you could "safely acquire" 2 wavelengths before the pupil constriction kicks in. Whereas with single exposure, you could have done 12 wavelengths easily (assuming that you can switch your light sources that fast, true for LEDs, not true for Xenon source with filter wheel necessarily). And with the multiple frames, you have to add some code to handle the motion artifacts and ghosting between the frames.
+
 #### Intraocular light scatter as extra?
 
 Combination of this ocular media density assessment with the intraocular light measurement by [Pau Santos (2018)](https://upcommons.upc.edu/handle/2117/121192)) (to replace/augment [OCULUS C-Quant from 2005](https://www.oculus.de/en/products/visual-test-equipment/c-quant/highlights/) / [Visiometrics  HD Analyzer](https://www.visiometrics.com/hd-analyzer/) / [Oculus Pentacam Scheimpflug](https://www.aao.org/focalpointssnippetdetail.aspx?id=5b89b5e8-19d4-4e49-9edf-d791ce4497a1)) would be interesting? And if you put effort in making the device as inexpensive and even open-source, it could be used in a lot of photoreception laboratories and low-resource settings routinely if the user experience (UX) is good (as the cost of SS-OCT "gold standard" is quite substantial for non-spectral purposes).
