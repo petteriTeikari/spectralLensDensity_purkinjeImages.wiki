@@ -195,3 +195,17 @@ Or take inspiration from "Arduino Ophthalmology" and visual neurosciences applic
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/arduino_ophthalmology.png)
 
 ***(A)** Pupillary Light Reflex (PLR) study with Arduino-driven illumination by [González et al. 2017](https://doi.org/10.1109/CONIELECOMP.2017.7891817), **(B)** Arduino-based design for low-cost pattern electroretinography (ERG) from [McInturff and Buchser 2015](http://doi.org/10.1515/bmt-2015-0042) (see also [Pradhikari et al. 2019](https://doi.org/10.1016/j.visres.2019.08.007)'s system with Arduino for melanopsin-dependent white noise ERG), **(C)** Arduino used for trigger pulses, with its better real-time performance over the mini PC (NUC), in the low-cost Optical Coherence Tomography (OCT) system by [Kim et al. 2018](https://dx.doi.org/10.1364%2FBOE.9.001232), [Song et al. 2019](https://doi.org/10.1167/tvst.8.3.61)*
+
+And make the optomechanics open-source as well (especially if you have designed the system with Zemax [OpticsBuilder](https://www.zemax.com/products/opticsbuilder) :P). Take inspiration from the projects shown below:
+
+![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/OIO.png)
+
+*[Open Indirect Ophthalmoscope (OIO)](https://lvpmitra.com/oio) by L V Prasad Eye Innovations/MIT, built around Raspberry Pi: "We aim to develop a device under $400 which can provide reasonable quality retinal images to clinicians." with the [CAD/Gerber/Solidworks design files available](https://hackaday.io/project/11943-open-indirect-ophthalmoscope)*
+
+![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/handheld_raspberry_pi_fundus.png)
+
+*[Wide field of view retinal imaging by handheld fundus camera](https://doi.org/10.1117/12.2510544) by Diego Palacios et al. (2019) from University of Miami.*
+
+![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/FraunhoferAICOS.png)
+
+*Handheld fundus camera prototypes developed by [https://www.aicos.fraunhofer.pt/en/home.html](Fraunhofer AICOS Portugal) (EyeFundusScope Compact and EyeFundusScope Standard), [David Melo et al. 2019](https://doi.org/10.1007/978-3-030-29196-9_2)*
