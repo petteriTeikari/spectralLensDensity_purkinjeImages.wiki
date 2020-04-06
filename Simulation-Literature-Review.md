@@ -116,7 +116,9 @@ The "need for >8-bit dynamic range increased the cost of the camera needed, thus
 
 ##### Multiframe acquisition with multiple exposure -> cheaper
 
-Might just be a lot easier to go with a cheap camera (even as cheap as the Raspberry Pi camera, see e.g. [Pagnutti et al. (2017)](https://doi.org/10.1117/1.JEI.26.1.013014); [Wilkes et al. (2016)](https://doi.org/10.3390/s16101649); [Bowman et al. 2019](https://arxiv.org/abs/1911.13295); and [Chen and Mukai 2017](https://dx.doi.org/10.1155%2F2017%2F4526243) for a fundus imaging example with Raspberry Pi), and acquire each wavelength at multiple exposures? 
+Might just be a lot easier to go with a cheap camera (even as cheap as the [Raspberry Pi Camera Module V2](https://www.lifewire.com/which-raspberry-pi-camera-module-should-you-buy-4090303) based on [Sony IMX219](https://github.com/techyian/MMALSharp/wiki/Sony-IMX219-Camera-Module), see e.g. [Pagnutti et al. (2017)](https://doi.org/10.1117/1.JEI.26.1.013014); [Wilkes et al. (2016)](https://doi.org/10.3390/s16101649); [Bowman et al. 2019](https://arxiv.org/abs/1911.13295); and [Chen and Mukai 2017](https://dx.doi.org/10.1155%2F2017%2F4526243) for a fundus imaging example with Raspberry Pi). Raspberry Pi V2 seems a like nice low-cost choice as people have already used it in scientific projects, with measured technical parameters, compared to non-brand generic "Aliexpress" board cameras (or [Google Coral Camera](https://www.arrow.com/en/research-and-events/articles/google-coral-camera-vs-raspberry-pi-camera-v2))?
+
+And acquire each wavelength at multiple exposures with this "low-cost" camera (still 10-bit RAW though with SOny IMX219)? 
 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/raspberryPi_calibration.png)
 
