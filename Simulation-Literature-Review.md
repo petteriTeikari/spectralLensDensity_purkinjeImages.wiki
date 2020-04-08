@@ -157,9 +157,9 @@ The cost of the camera depends on how many wavelengths you want to measure? For 
 
 ##### In practice
 
-Easier to use LEDs that can be switched quickly with some low-cost electronics driving it (e.g. see various [Arduino projects](https://scholar.google.co.uk/scholar?hl=en&as_sdt=0%2C5&q=arduino+visual+stimulator+light+LED&btnG=) such as [Cao et al. 2015](https://doi.org/10.1167/15.1.27) with [TI TLC5940](http://www.ti.com/product/TLC5940?keyMatch=TLC5940&tisearch=Search-EN-everything&usecase=part-number) and [Zimmermann et al. 2020](https://doi.org/10.1101/2020.03.10.986000) with [TI TLC5947 LED driver](http://www.ti.com/product/TLC5947), with open-source software such as [QDSpy](http://qdspy.eulerlab.de/) available.
+Easier to use LEDs that can be switched quickly with some low-cost electronics driving it (e.g. see various [Arduino projects](https://scholar.google.co.uk/scholar?hl=en&as_sdt=0%2C5&q=arduino+visual+stimulator+light+LED&btnG=) such as [Cao et al. 2015](https://doi.org/10.1167/15.1.27) with [TI TLC5940](http://www.ti.com/product/TLC5940?keyMatch=TLC5940&tisearch=Search-EN-everything&usecase=part-number) and [Zimmermann et al. 2020](https://doi.org/10.1101/2020.03.10.986000) with [TI TLC5947 LED driver](http://www.ti.com/product/TLC5947), with open-source software such as [QDSpy](http://qdspy.eulerlab.de/) available. You can use pre-determined neutral density filters per LED (if needed), and narrow the `hbw` with additional interference filters.
 
-![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/https://github.com/eulerlab/open-visual-stimulator/raw/master/pics/Zebrafish_Cinema.png)
+![alt text](https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/master/pics/Zebrafish_Cinema.png)
 
 [eulerlab](https://github.com/eulerlab) / [open-visual-stimulator](https://github.com/eulerlab/open-visual-stimulator) 
 
