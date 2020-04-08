@@ -163,6 +163,10 @@ Easier to use LEDs that can be switched quickly with some low-cost electronics d
 
 [eulerlab](https://github.com/eulerlab) / [open-visual-stimulator](https://github.com/eulerlab/open-visual-stimulator) 
 
+Some [options](https://www.dropbox.com/s/j1i7vuyf5lgo9za/arduinoDue_manuscript_v15-06-25_commentBoxes.pdf?dl=0) for LED drivers couple of years ago:
+
+![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/LED_Drivers.png)
+
 #### Intraocular light scatter as extra?
 
 Combination of this ocular media density assessment with the intraocular light measurement by [Pau Santos (2018)](https://upcommons.upc.edu/handle/2117/121192)) (to replace/augment [OCULUS C-Quant from 2005](https://www.oculus.de/en/products/visual-test-equipment/c-quant/highlights/) / [Visiometrics  HD Analyzer](https://www.visiometrics.com/hd-analyzer/) / [Oculus Pentacam Scheimpflug](https://www.aao.org/focalpointssnippetdetail.aspx?id=5b89b5e8-19d4-4e49-9edf-d791ce4497a1)) would be interesting? And if you put effort in making the device as inexpensive and even open-source, it could be used in a lot of photoreception laboratories and low-resource settings routinely if the user experience (UX) is good (as the cost of SS-OCT "gold standard" is quite substantial for non-spectral purposes).
