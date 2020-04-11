@@ -116,6 +116,10 @@ We really cannot get the crystalline lens density as a spatial map (as possible 
 
 The "need for >8-bit dynamic range increased the cost of the camera needed, thus some computational approaches are needed for "multiframe-HDR" probably and use of some embedded deep learning-"compatible" platform such as NVIDIA Nano / NVIDIA Xavier NX (see [define_camera_spectral_sensitivity.m](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/blob/37c7bdd0cd91462e6c85d4375b8289488a8eb66a/define_camera_spectral_sensitivity.m#L57) for some links to start your search)
 
+Computational imaging quite of an "umbrella term", and if the term is a bit new to you, you could check this nice layman overview: [vision-systems.com Improve your vision system with computational imaging](https://www.vision-systems.com/lighting-optics/article/14073172/improve-your-vision-system-with-computational-imaging), _see below_
+
+![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/CI.png)
+
 ##### Multiframe acquisition with multiple exposure -> cheaper
 
 Might just be a lot easier to go with a cheap camera (even as cheap as the [Raspberry Pi Camera Module V2](https://www.lifewire.com/which-raspberry-pi-camera-module-should-you-buy-4090303) based on [Sony IMX219](https://github.com/techyian/MMALSharp/wiki/Sony-IMX219-Camera-Module), see e.g. [Pagnutti et al. (2017)](https://doi.org/10.1117/1.JEI.26.1.013014); [Wilkes et al. (2016)](https://doi.org/10.3390/s16101649); [Bowman et al. 2019](https://arxiv.org/abs/1911.13295); and [Chen and Mukai 2017](https://dx.doi.org/10.1155%2F2017%2F4526243) for a fundus imaging example with Raspberry Pi). Raspberry Pi V2 seems a like nice low-cost choice as people have already used it in scientific projects, with measured technical parameters, compared to non-brand generic "Aliexpress" board cameras (or [Google Coral Camera](https://www.arrow.com/en/research-and-events/articles/google-coral-camera-vs-raspberry-pi-camera-v2))?
