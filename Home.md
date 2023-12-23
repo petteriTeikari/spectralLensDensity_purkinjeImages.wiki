@@ -180,7 +180,7 @@ _[Φ18mm/0.7in RGB Dot Laser DPSS Parts & TTL Driver Board For Sighting Device D
 
 And remember to at least measure the temperature if not even control it as your wavelengths start to shift as a function of the operating temperature (not just environmental temperature)
 
-![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/fd245671-5928-4b6b-b287-d64b6ef6d65a)
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/20f8e6c8-7382-46b1-8142-b6c63626a489)
 
 _[Understanding LED Internal Thermal Resistance](https://www.digikey.it/it/articles/understanding-led-internal-thermal-resistance), [Preventing Excessive LED Junction Temperature](https://www.digikey.com/en/articles/preventing-excessive-led-junction-temperature), [MechaTronix Calculation of the required LED Cooler Thermal Resistance](https://www.led-heatsink.com/thermal-calculation), [Laser Operation: Temperature Control and Mount Selection](https://www.photonics.com/Articles/Laser_Operation_Temperature_Control_and_Mount/a57161)_
 
