@@ -80,6 +80,13 @@ You can use the spectral sensitivity (defined either for photon flux or for irra
 
 The correction is not that massive in the end (2.5x increase ~ 0.4 log unit increase) compared for example to the 10x (1 log unit) increase of 410 nm light stimulus by [Johnson et al. 1993](https://www.ncbi.nlm.nih.gov/pubmed/8302531) who had otherwise problems in detecting 4th Purkinje image at all.
 
+Raspberry Pi camera spectral sensitivities would be like these:
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/3b9a15ba-83fd-43cb-ad32-9b017c98b36b)
+
+_(left) https://github.com/bluegreen-labs/raspberry_pi_camera_responses, (right) https://github.com/bluegreen-labs/raspberry_pi_camera_responses/blob/master/est-nir-response/Sony_IMX219_NIRESTIMATE_spectral_response.csv_
+
+
 We can simulate (computed in [`estimate_illumination_compensation()`](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/blob/40f097a7c9f73dc0b5fa61deaaf5621fa98e5b1a/sensitivity_analysis_wrapper.m#L247)the needed illumination compensation using the ocular media model by [van de Kraats and van Norren 2007](https://doi.org/10.1364/JOSAA.24.001842) which will give a estimate for nice pre-correction in order to have a better use of the dynamic range of the camera:
 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/illuminationCorrection_on_lensDensity.png)
