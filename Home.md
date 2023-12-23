@@ -158,13 +158,31 @@ For desktop setup calibration purposes, you can use some high-end industrial cam
 
 ##### Ideal setup if cost would not be an issue
 
-We could built the setup around the desire for 200ms "pupil-constriction-free" window, and in practice we would be limited by the camera and fiber attenuator speed (if we want to use one for the illumination compensation and as electronically controllable neutral density filter). Fast cameras with decent (>12-bit) dynamic range tend to be more expensive (for example the Ximea chosen is probably around $20,000). 
+We could built the setup around the desire for 200ms "pupil-constriction-free" window, and in practice we would be limited by the camera and fiber attenuator speed (if we want to use one for the illumination compensation and as electronically controllable neutral density filter). Fast cameras with decent (>12-bit) dynamic range tend to be more expensive (for example the Ximea is probably around $20,000, and is not apparently even not the greatest as a camera). 
 
 The cost of the camera depends on how many wavelengths you want to measure? For example at 10 nm intervals between 400 and 590 nm, you would need to do 20 acquisitions within 200 milliseconds (10 ms per capture), and even a relatively "slow" 100 fps camera such as the 16-bit [pco.edge 4.2](https://www.pco.de/scientific-cameras/pcoedge-42/) would be sufficient for that. And now you could potentially challenge (well validate) the [van de Kraats and van Norren 2007](https://doi.org/10.1364/JOSAA.24.001842) ocular media model, instead of acquiring just a couple of wavelengths and fitting the model to these measurements.
 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/dreamSetup.png)
 
 ***Dream setup** consists of **1) White light** source with rather flat spectrum at visible range, that can be either coherent source (e.g. [NKT SuperK Compact supercontinuum laser](https://www.nktphotonics.com/lasers-fibers/product/superk-compact-supercontinuum-lasers/), [SPD as .csv](https://raw.githubusercontent.com/petteriTeikari/lightLab/master/database/LightSources/artificial/SuperK_COMPACT_NKT_Photonics_SupercontinuumWhiteLaser_400-2400nm_y-uWperNm.txt), and see also the [EU Galahad](https://galahad-project.eu/) project in which a low-cost supercontinuum source is developed by NKT et al.), or incoherent light source (e.g. [Cermax XL3000 by Excelitas](https://www.excelitas.com/product-category/cermax-xenon), [SPD as .csv](https://raw.githubusercontent.com/petteriTeikari/lightLab/master/database/LightSources/artificial/Cermax_EX300_Xenon300W_200-1100nm_y-mWperNm.txt)), **2)** (Optional) **Neutral density filter** for illumination compensation (e.g. Thorlabs [Electronic Variable Optical Attenuators (VOA), Voltage Controlled & Fiber Coupled](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=10884#ad-image-0), *450 nm* to 600 nm), **3)** Acousto-optical tunable filter (AOTF) for filtering the fiber-delivered white light (e.g. [Gooch & Housego TF550-300-4-6-GH57A](https://gandh.com/product/tf550-300-4-6-gh57a-aotf/), `hbw` = 4 nm), that is driven by RF driver controlled by some "DAQ" solution (e.g. [LabJack T7-Pro](https://labjack.com/products/t7) or [Arduino Zero](https://store.arduino.cc/arduino-zero)), **4)** Some **collimating fiber optics** through a ["semi-circle" mask](https://www.researchgate.net/publication/26294842_Instrument_for_measuring_the_misalignments_of_ocular_surfaces/figures?lo=1) (or not) for easy distinction between 1st and 4th Purkinje image, **5) Fast camera** with good dynamic range. **6** Controlling computer (either desktop, or embedded like [NVIDIA Jetson family](https://www.anandtech.com/show/15070/nvidia-gives-jetson-xavier-a-trim-announces-nanosized-jetson-xavier-nx)), that hopefully runs some automatic visual tracking algorithm for the Purkinje Images for real-time quality control and density/scatter estimation.*
+
+**More feasible setup**:
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/85b7f824-551a-453f-b768-c84a0fcc8cd5)
+
+_(left) [Thorlabs Fiber-Coupled LEDs](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=5206), (right) any luck from Alibaba? e.g. 
+ [405nm-980nm 10W Coaxial Pigtail fiber coupled laser diode module](https://www.alibaba.com/product-detail/405nm-980nm-10W-Coaxial-Pigtail-fiber_60802824346.html?spm=a2700.galleryofferlist.normal_offer.d_title.6665103eluyLTv)
+
+Party disco lasers even more inexpensive:
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/1ba72a50-8118-48da-9340-b3a6adae387c)
+_[Φ18mm/0.7in RGB Dot Laser DPSS Parts & TTL Driver Board For Sighting Device Disco DJ Party Projector Stage Lighting Diode Module](https://www.aliexpress.com/item/1005004629078676.html?src=google&src=google&albch=shopping&acnt=897-548-8760&slnk=&plac=&mtctp=&albbt=Google_7_shopping&gclsrc=aw.ds&albagn=888888&ds_e_adid=&ds_e_matchtype=&ds_e_device=c&ds_e_network=x&ds_e_product_group_id=&ds_e_product_id=en1005004629078676&ds_e_product_merchant_id=109155840&ds_e_product_country=FI&ds_e_product_language=en&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=19367072877&albag=&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gclid=CjwKCAiAp5qsBhAPEiwAP0qeJtfvfcN27A9Cyt-su3KfLZotPJ9U6O6ofmLj-qTM9C3M_T90HXiU5BoCxSAQAvD_BwE&aff_fcid=32916f1457704839bd18045926c0a384-1703352392555-03632-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=32916f1457704839bd18045926c0a384-1703352392555-03632-UneMJZVf&terminal_id=3b41293ad2d047e1b3b493ee03f788df&afSmartRedirect=y)_
+
+And remember to at least measure the temperature if not even control it as your wavelengths start to shift as a function of the operating temperature (not just environmental temperature)
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/fd245671-5928-4b6b-b287-d64b6ef6d65a)
+
+_[Understanding LED Internal Thermal Resistance](https://www.digikey.it/it/articles/understanding-led-internal-thermal-resistance), [Preventing Excessive LED Junction Temperature](https://www.digikey.com/en/articles/preventing-excessive-led-junction-temperature), [MechaTronix Calculation of the required LED Cooler Thermal Resistance](https://www.led-heatsink.com/thermal-calculation), [Laser Operation: Temperature Control and Mount Selection](https://www.photonics.com/Articles/Laser_Operation_Temperature_Control_and_Mount/a57161)_
 
 ##### In practice
 
@@ -174,7 +192,7 @@ Easier to use LEDs that can be switched quickly with some low-cost electronics d
 
 [eulerlab](https://github.com/eulerlab) / [open-visual-stimulator](https://github.com/eulerlab/open-visual-stimulator) 
 
-Some [options](https://www.dropbox.com/s/j1i7vuyf5lgo9za/arduinoDue_manuscript_v15-06-25_commentBoxes.pdf?dl=0) for LED drivers couple of years ago:
+Some [options (from 2013)](https://www.dropbox.com/s/j1i7vuyf5lgo9za/arduinoDue_manuscript_v15-06-25_commentBoxes.pdf?dl=0) for LED drivers:
 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/LED_Drivers.png)
 
