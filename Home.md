@@ -267,10 +267,20 @@ And make the optomechanics open-source as well (especially if you have designed 
 
 You in the end would like to design "one-push-of-a-button" device in which the user/operator pushes once a putton, desiderata for the image processing could be:
 
-* automatically find the Purkinje images from the acquired frames (object detection, segmentation)
+* automatically find the Purkinje images from the acquired frames (object detection, segmentation, see some YOLO variants if you had the annotation done with [diffgram](https://www.diffgram.com/) for example, otherwise you could try something more open vocabularish first? e.g. [Maalouf et al. (2023): "Follow Anything: Open-set detection, tracking, and following in real-time"](https://arxiv.org/abs/2308.05737), [Yao et al. 2023: "DetCLIPv2: Scalable Open-Vocabulary Object Detection Pre-training via
+Word-Region Alignment"](https://openaccess.thecvf.com/content/CVPR2023/papers/Yao_DetCLIPv2_Scalable_Open-Vocabulary_Object_Detection_Pre-Training_via_Word-Region_Alignment_CVPR_2023_paper.pdf) or [Matthias Minderer et al. (2023): "Scaling Open-Vocabulary Object Detection"](https://arxiv.org/abs/2306.09683))
 
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/7f009d26-8652-4798-a89f-94ca80facdd4)
+_2D object detection and segmentation illustration. Image from [Tabarnero et al. 2006](https://doi.org/10.1364/OE.14.010945)_
 
+* (optional) if you would have real-time OCT to help with the alignment you could segment in 3D as well:
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/68dffbb9-f914-457f-a378-aa9253d8a86a)
+_from [Sun et al. 2014](https://doi.org/10.1117/1.OE.53.6.061704)_
 
 * (optional) pupil segmentation to help alignment if the pupil is blocking the crystalline lens Purkinje images? e.g. some YOLO-derivation for pupil detection and segmentation ([https://github.com/shreyaskorde16/Eye-pupil-segmentation?tab=readme-ov-file](Eye pupil segmentation using YOLOv8 on eye images taken from raspberry pi camera))? 
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/2761e3ec-ec71-484e-8cc3-50cb64b79164)
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/aa585569-f408-413c-9cd6-db8e893e630e)
+_intersection with the pupil (AcP) and the 1st Purkinje reflection (PI), image from [Pablo Artal](https://pabloartal.blogspot.com/2015/07/achromatic-axis-and-corneal-reflections.html) 
