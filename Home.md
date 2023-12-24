@@ -283,4 +283,4 @@ _from [Sun et al. 2014](https://doi.org/10.1117/1.OE.53.6.061704)_
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/2761e3ec-ec71-484e-8cc3-50cb64b79164)
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/aa585569-f408-413c-9cd6-db8e893e630e)
-_intersection with the pupil (AcP) and the 1st Purkinje reflection (PI), image from [Pablo Artal](https://pabloartal.blogspot.com/2015/07/achromatic-axis-and-corneal-reflections.html) 
+_intersection with the pupil (AcP) and the 1st Purkinje reflection (PI), image from [Pablo Artal](https://pabloartal.blogspot.com/2015/07/achromatic-axis-and-corneal-reflections.html)_
