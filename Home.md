@@ -1,4 +1,4 @@
-### Yellowed ocular media in practice
+# Yellowed ocular media in practice
 
 And if you would take out the crystalline lens from aged human eye (done during cataract surgery), the result would look something like this:
 
@@ -16,7 +16,7 @@ And with the increasing popularity of violet-pumped white LEDs (e.g. [SORAA Blue
 
 ***(A)** [Petteri Teikari (2012) PhD thesis](https://tel.archives-ouvertes.fr/file/index/docid/999326/filename/TH2012_Teikari_Petteri_ii.pdf) discussion, **(B)** [SORAA Bluefree/Zeroblue/Healthy](https://www.soraa.com/soraa-pro/technology/zeroblue.php) marketing material with the violet-pumped white LED, **(C)** Nichia's alternative ([Nichia Optisolis](https://www.nichia.co.jp/en/product/led_sp_optisolis.html)) to SORAA Zeroblue line. Along with the advertised "circadian protection", the violet-pumped LEDs give broader light spectrum, thus better color rendering as well*
 
-### Fluorescence
+# Fluorescence
 
 You can use fluorescence to measure the blue light transmittance of the crystalline lens (_see below A_ by [Broendsted et al. 2011](http://dx.doi.org/10.1159%2F000323576)), or the crystalline lens fluorescence can just interfere with clinical retinal imaging as illustrated _below B_ ([Yung et al. 2016](https://doi.org/10.1186/s40942-016-0035-x))
 
@@ -24,7 +24,7 @@ You can use fluorescence to measure the blue light transmittance of the crystall
 
 ***(A)** A schematic of the mechanism behind the Fluorotron Master for autofluorescence-based crystalline lens transmission measurement for circadian / non-image forming (NIF) photoreception studies ([Broendsted et al. 2011](http://dx.doi.org/10.1159%2F000323576)), **(B)** Excitation and emission spectra of common retinal imaging modalities. Fluorescein angiography and fundus autofluorescence operate in the blue–green spectra of visible light, while indocyanine green angiography (ICG) utilizes the infrared spectra. The crystalline lens, a common source of interference, has an emission peak similar to that of lipofuscin ([Yung et al. 2016](https://doi.org/10.1186/s40942-016-0035-x))*
 
-### PSF of ocular media layers
+# PSF of ocular media layers
 
 It would be interesting to have some estimate of the **point-spread-function (PSF)** of the different surfaces, as remember that (from [Navarro et al. 1986](https://doi.org/10.1364/JOSAA.3.000228)):
 
@@ -46,7 +46,7 @@ If you want to start measuring the wavelength-dependency of the intraocular scat
 
 ***(A)** Scale model of the eye ([http://hyperphysics.phy-astr.gsu.edu/](http://hyperphysics.phy-astr.gsu.edu/hbase/vision/eyescal2.html)), **(B)** Main characteristics of Liou-Brennan model eye for each of the ocular surfaces [Pablo Benito Lopez, 2015](https://www.research.manchester.ac.uk/portal/en/theses/measuring-and-modelling-forward-light-scattering-in-the-human-eye(6bcbd5df-0e0b-428d-b250-30db2bb547fc).html).*
 
-#### Zemax model with proper optomechanical alignment?
+ Zemax model with proper optomechanical alignment?
 
 Might take some optimization to get nicely separated Purkinje Images (see below A for [Pau Santos (2018)](https://upcommons.upc.edu/handle/2117/121192)'s analysis on the relation image size and object distance) with extra set of non-Purkinje reflection possibly occurring (see below B from [Mariana Quelhas Dias Rodrigues Almeida (2012)](https://www.semanticscholar.org/paper/Detection-of-purkinje-images-for-automatic-of-and-Almeida/9e9cf0d52edded3151898e21db6634d98a8b6f9b)). 
 
@@ -62,7 +62,7 @@ You can see nicely from the little animation from [Tabarnero and Artal 2014](htt
 
 [Aguirre 2019](http://dx.doi.org/10.1038/s41598-019-45827-3) has also open-source 3D ray-tracing MATLAB code for modeling the entrance pupil of the human eye, available in [https://github.com/gkaguirrelab/gkaModelEye](https://github.com/gkaguirrelab/gkaModelEye), that could be used potentially.
 
-### Camera Modeling
+# Camera Modeling
 
 At the moment the camera's quantum efficiency is imported with no idea of the absolute irradiance / photon flux of the light source(s) used. You want your setup to comply to the standard [ISO 15004-2:2007 “Ophthalmic instruments -- Fundamental requirements and test methods - Part 2: Light hazard protection”](https://www.iso.org/standard/38952.html) to not cause hazard for the eyes of the subjects. This in turn means that you should calculate your absolute irradiances in any case, and then you could plug those values to your camera model and measure/estimate the effect of camera selection to your final ocular media density estimates?
 
@@ -72,7 +72,7 @@ At the moment the camera's quantum efficiency is imported with no idea of the ab
 
 _Table 3.2 of the ISO 15004-2:2007 “Limit values for continuous wave instruments”, Group 1 limit values for continuous wave instruments (Table 2, 5.4.1.4 of the ISO 15004-2:2007; Table 2, 5.4.1.6 of the ISO 15004-2:2007)_
 
-#### Illumination compensation
+ Illumination compensation
 
 You can use the spectral sensitivity (defined either for photon flux or for irradiance) to increase the intensity of wavelengths for which your camera's sensor is less sensitive. For example, our example the sensor Sony IMX252 of FLIR-Blackfly-S-USB3 is the least sensitive to 380 nm (within the range 380-700nm, _see below_)
 
@@ -101,7 +101,7 @@ _The 60 year old template lens should have as large as 2 log unit compensation i
 
 You naturally have to take un-compensate this then in your analysis code, and use multiple exposures (HDR) to acquire both 1st and 4th Purkinje image in the elderly without intensity saturation as their intensity difference is so large.
 
-##### Problem with the pupil constriction
+# Problem with the pupil constriction
 
 Increasing the corneal irradiance will cause for the pupil to constrict (PLR), possibly removing the Purkinje images behind the iris (i.e. 3rd and 4th Purkinje images). If you can do the full spectral sequence under **~240 milliseconds**, you should be able to avoid this though (_see below_). In practice you would like to have some ["modeling light"](https://www.dpreview.com/forums/thread/3921207) (e.g. NIR, or some dim long-wavelength light) to monitor the proper alignment of the eye and existence of all the Purkinje images without doing the actual measuring sequence that will cause the pupil constriction.
 
@@ -109,9 +109,9 @@ Increasing the corneal irradiance will cause for the pupil to constrict (PLR), p
 
 ***(A)** A and B: the latencies of the pupillary responses for binocular and monocular presentation, respectively. • and —, data from the normal pupil; ○ and - - -, data collected for the response of the sympathectomized pupil to the same stimuli. Error bars represent SDs from the mean [Clarke et al. 2003](https://doi.org/10.1152/jn.01131.2002), **(B)** Determination of the onset of pupil contraction by using velocity and acceleration analysis. A single contraction phase of a pupil light reflex is shown, and superimposed are the velocity and acceleration (unfiltered traces are dashed). Only the velocity data have been additionally filtered (solid line). The portion of the velocity trace where maximum slope occurred is the time when the acceleration trace showed a well-defined trough, and this was the time when the onset of pupil contraction was defined (vertical line). [Bergamin and Kardon 2003](https://doi.org/10.1167/iovs.02-0468), **(C)** Series of linear correlations comparing the latency of the right and left pupils recorded simultaneously in one typical normal subject at multiple light intensities applied to the right and left eyes (eight repetitions per intensity and eye). In each panel, the linear correlation is shown for all 80 reflexes (open circles and dashed line) and also for the mean latency derived from each set of eight light reflexes at the five stimulus intensities applied to each eye (10 filled circles and solid line). Circles at data points with the same latency are superimposed. Four different data samples for the right versus left pupil latencies are shown: the video recording of data at 60-Hz (A), the 1000-Hz data derived from the photodiode (B), the interpolated data at 60 to 300 Hz (C), and the reduced 1000- to 58.8-Hz data (D). The correlation of latency between the right and left pupils was better when the eight reflexes for each stimulus intensity were averaged. [Bergamin and Kardon 2003](https://doi.org/10.1167/iovs.02-0468).*
 
-### Limitations
+# Limitations
 
-#### Lack of spatial map
+ Lack of spatial map
 
 We really cannot get the crystalline lens density as a spatial map (as possible with SS-OCT with NIR Laser, see e.g.  [Alberto de Castro et al. 2018](https://doi.org/10.1167/iovs.17-23596); and EU's [Galahad Project](https://galahad-project.eu/) for developing low-cost supercontinuum light sources allowing visible light OCT, e.g. [Shu et al. 2019](https://dx.doi.org/10.21037%2Fqims.2019.05.01) and [Chong et al. 2018](https://doi.org/10.1364/BOE.9.001477)), thus the interest of big pharma is probably limited for using Purkinje images-based system to track the efficacy of their cataract-stopping/reversing medication. Likewise, some researchers working on Alzheimer's Disease might want to revisit the "biomarker hunt" with equatorial supranuclear cataracts below the lens capsule (see e.g. [Goldstein et al. 2003](https://doi.org/10.1016/S0140-6736(03)12981-9), [Michael et al. 2013](https://doi.org/10.1016/j.exer.2012.10.012); and reviewed by [Chang et al. 2014](https://doi.org/10.1016/j.jalz.2013.06.004). See below examples of SS-OCT scans:
 
@@ -119,7 +119,7 @@ We really cannot get the crystalline lens density as a spatial map (as possible 
 
 ***(A)** Optical coherence tomography images obtained from the CASIA2 anterior and posterior lens boundary are automatically drawn (orange dot lines), and their curvatures are calculated by the built-in software. Optic axis of lens (vertical orange dot lines) and vertex normal (vertical blue solid line) are automatically drawn and crystalline lens thickness is also calculated by the built-in software (vertical orange solid line) [Shoji et al. 2016](http://dx.doi.org/10.1136/bmjophth-2016-000058), **(B)**  Post-processing of volumetric SS-OCT data of the 26-yo healthy young subject. (a) Signal from the lens of the motion-corrected volumetric data is segmented. Anterior and posterior capsule, anterior and posterior cortex and the nucleus are segmented to enable determination of different parameters in those components. (b) Sagittal (side) projection (MIP) of the crystalline lens. (c) Examples of en-face projections of the lens capsule, nucleus and the cortex. Images were not corrected for light refraction [Grulkowski et al. 2018](https://doi.org/10.1364/BOE.9.003821), **(C)** . Posterior subcapsular cataract imaged with the SS-OCT in a 53-year-old (top row) and a 77-year-old (bottom row) pre-cataract surgery male patient. Central cross-section (A, E), lateral projection (B, F) of the maximum intensity, axial projection of the anterior (C, G), and the posterior (D, H) part of the crystalline lens. Although the anterior segment of the crystalline lens (C, G) seems normal, the observation of the posterior segment (D, H) reveals the shape and extent of the posterior subcapsular cataract. Scale bars: 1 mm [Alberto de Castro et al. 2018](https://doi.org/10.1167/iovs.17-23596).*
 
-#### Need for high dynamic range -> higher setup cost
+ Need for high dynamic range -> higher setup cost
 
 The "need for >8-bit dynamic range increased the cost of the camera needed, thus some computational approaches are needed for "multiframe-HDR" probably and use of some embedded deep learning-"compatible" platform such as NVIDIA Nano / NVIDIA Xavier NX (see [define_camera_spectral_sensitivity.m](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/blob/37c7bdd0cd91462e6c85d4375b8289488a8eb66a/define_camera_spectral_sensitivity.m#L57) for some links to start your search)
 
@@ -127,7 +127,7 @@ Computational imaging quite of an "umbrella term", and if the term is a bit new 
 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/CI.png)
 
-##### Multiframe acquisition with multiple exposure -> cheaper
+# Multiframe acquisition with multiple exposure -> cheaper
 
 Might just be a lot easier to go with a cheap camera (even as cheap as the [Raspberry Pi Camera Module V2](https://www.lifewire.com/which-raspberry-pi-camera-module-should-you-buy-4090303) based on [Sony IMX219](https://github.com/techyian/MMALSharp/wiki/Sony-IMX219-Camera-Module), see e.g. [Pagnutti et al. (2017)](https://doi.org/10.1117/1.JEI.26.1.013014); [Wilkes et al. (2016)](https://doi.org/10.3390/s16101649); [Bowman et al. 2019](https://arxiv.org/abs/1911.13295); and [Chen and Mukai 2017](https://dx.doi.org/10.1155%2F2017%2F4526243) for a fundus imaging example with Raspberry Pi). Raspberry Pi V2 seems a like nice low-cost choice as people have already used it in scientific projects, with measured technical parameters, compared to non-brand generic "Aliexpress" board cameras (or [Google Coral Camera](https://www.arrow.com/en/research-and-events/articles/google-coral-camera-vs-raspberry-pi-camera-v2))?
 
@@ -156,7 +156,7 @@ For desktop setup calibration purposes, you can use some high-end industrial cam
 
 ***(C)** The dynamic range of a particular CCD is dependent upon several variables. Dark current is strongly influenced by temperature, doubling every 8 to 10 degrees Centigrade. At higher temperatures, dark current is dominant, while at lower temperatures, dynamic range is determined by the noise of the output amplifier. The amount of dark charge collected in each pixel is dependent not only on the device temperature, but also on the integration time and the storage time before readout. The noise level is also proportional to the bandwidth of the read-out amplifier, which is influenced by pixel transfer rate and is thus affected by the clock frequency. As the clocking frequency is increased, the number of dark current and shot noise electrons is correspondingly decreased and less bandwidth is required by the output amplifier and video-processing electronics. An increase in the total integration time produces an increase in dark current and a subsequent decrease in dynamic range, but this effect only comes into play at integration times exceeding 5 minutes [Hamamatsu: Dynamic Range](https://hamamatsu.magnet.fsu.edu/articles/dynamicrange.html)*.
 
-##### Ideal setup if cost would not be an issue
+# Ideal setup if cost would not be an issue
 
 We could built the setup around the desire for 200ms "pupil-constriction-free" window, and in practice we would be limited by the camera and fiber attenuator speed (if we want to use one for the illumination compensation and as electronically controllable neutral density filter). Fast cameras with decent (>12-bit) dynamic range tend to be more expensive (for example the Ximea is probably around $20,000, and is not apparently even not the greatest as a camera). 
 
@@ -184,7 +184,7 @@ And remember to at least measure the temperature if not even control it as your 
 
 _[Understanding LED Internal Thermal Resistance](https://www.digikey.it/it/articles/understanding-led-internal-thermal-resistance), [Preventing Excessive LED Junction Temperature](https://www.digikey.com/en/articles/preventing-excessive-led-junction-temperature), [MechaTronix Calculation of the required LED Cooler Thermal Resistance](https://www.led-heatsink.com/thermal-calculation), [Laser Operation: Temperature Control and Mount Selection](https://www.photonics.com/Articles/Laser_Operation_Temperature_Control_and_Mount/a57161)_
 
-##### In practice
+# In practice
 
 Easier to use LEDs that can be switched quickly with some low-cost electronics driving it (e.g. see various [Arduino projects](https://scholar.google.co.uk/scholar?hl=en&as_sdt=0%2C5&q=arduino+visual+stimulator+light+LED&btnG=) such as [Cao et al. 2015](https://doi.org/10.1167/15.1.27) with [TI TLC5940](http://www.ti.com/product/TLC5940?keyMatch=TLC5940&tisearch=Search-EN-everything&usecase=part-number) and [Zimmermann et al. 2020](https://doi.org/10.1101/2020.03.10.986000) with [TI TLC5947 LED driver](http://www.ti.com/product/TLC5947), with open-source software such as [QDSpy](http://qdspy.eulerlab.de/) available. You can use pre-determined neutral density filters per LED (if needed), and narrow the `hbw` with additional interference filters.
 
@@ -196,7 +196,7 @@ Some [options (from 2013)](https://www.dropbox.com/s/j1i7vuyf5lgo9za/arduinoDue_
 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/LED_Drivers.png)
 
-#### Intraocular light scatter as extra?
+ Intraocular light scatter as extra?
 
 Combination of this ocular media density assessment with the intraocular light measurement by [Pau Santos (2018)](https://upcommons.upc.edu/handle/2117/121192)) (to replace/augment [OCULUS C-Quant from 2005](https://www.oculus.de/en/products/visual-test-equipment/c-quant/highlights/) / [Visiometrics  HD Analyzer](https://www.visiometrics.com/hd-analyzer/) / [Oculus Pentacam Scheimpflug](https://www.aao.org/focalpointssnippetdetail.aspx?id=5b89b5e8-19d4-4e49-9edf-d791ce4497a1)) would be interesting? And if you put effort in making the device as inexpensive and even open-source, it could be used in a lot of photoreception laboratories and low-resource settings routinely if the user experience (UX) is good (as the cost of SS-OCT "gold standard" is quite substantial for non-spectral purposes).
 
@@ -221,7 +221,7 @@ And things get slightly more complicated if you want to model the actual visual 
 
 ***(A)** (above)  Types of scatter produced by different sizes of particles: Scatter produced by small particles whose size is less than 1/10 the size of the incident wavelength) is principally Rayleigh (A) and produces a homogenous scatter pattern around the particle. For larger particles than the incident wavelength Mie scatter takes place (B and C). The Mie scatter pattern produced by large particles is narrower in forward direction when the particle is larger (C). (below) Methods to evaluate light scatter ([Bohren and Huffman, 1998](http://doi.org/10.1002/9783527618156)). While Mie scatter approximation is only valid for spherical particles of any size,1 Rayleigh approximation can be used only for particles whose size is less than 1/10 the size of incident wavelength. In case of particles whose size is larger than 1/10 the size of the incident wavelength, a geometrical approximation is applied which consist in a combination of both Mie and Rayleigh approximations. With respect to the scatter angle produced by the particles, Mie approximation considers a scatter pattern which is predominantly in forward direction, while Rayleigh is in backward direction. **(B)** Observers’ view of the experimental setup. The functional contrast sensitivity test was carried out on a CRT monitor. The glare source was positioned to the right of the monitor, 10° from fixation. The Landolt C target was presented at three locations, which corresponded to angular eccentricities of 15°, 10° and 5° with respect to the glare source. The three locations were interleaved randomly and the observer’s task was to report the orientation of the gap. The gap size was set at 4′ for foveal targets and 8′ for peripheral targets. The screen luminance was at (A) 1 cd/m2, (B) 2.6 cd/m2 or (C) 26 cd/m2. The task was performed under (A) no glare, (B) low intensity glare: 1.35 lm/m2 or (C) high intensity glare: 19.21 lm/m2. Pupil size was measured continuously and the mean value during the test was used to calculate retinal illuminance. **(C)** Data from both (A) Fig. 4.D and (B) Fig. 6.D are replotted on a linear scale to illustrate more clearly why it is necessary to also consider how the presence of a glare source at low background luminance affects retinal sensitivity to contrast, in addition to the direct changes in the physical contrast of the retinal image through scattered light.*
 
-##### Assessment of glare in architectural lighting and as a predictor of driving performance in the elderly
+# Assessment of glare in architectural lighting and as a predictor of driving performance in the elderly
 
 The intraocular light scatter measurement device could be useful in lighting design studies when quantifying glare *in situ* and especially among elderly population that have higher intraocular light scatter?
 
@@ -229,7 +229,7 @@ The intraocular light scatter measurement device could be useful in lighting des
 
 ***(A)** Intraocular light scatter in aged population is particularly disabling when driving (see e.g. [van den Berg et al. 2009](https://doi.org/10.3921/joptom.2009.112) and [Ortiz-Peregrina et al. 2020](https://doi.org/10.1371/journal.pone.0227892)), **(B)** It is not always trivial how to even evaluate glare, so you could have a look of the review of current state-of-the-art by [Wienold et al. 2019]() with the basic definitions of architectural lighting glare from [Professional Electricial (2018)](https://professional-electrician.com/technical/the-glare-essentials/), **(C)** Different devices and software for measurement; (above) [LDA LumiDisp Luminance Analyzer](http://www.lumidisp.eu/glare-measurement/) able to carry out [Unified Glare Index (UGR) evaluation](https://www.luxreview.com/2016/10/05/is-that-fitting-ugr19-compliant/), (left-bottom) Raspberry Pi-based luminance meter from [Kruisselbrink et al. 2017](https://doi.org/10.26607/ijsl.v19i1.76), (right-bottom) Veiling glare index measurement with a new yesy system from [Scopatz 2017](https://doi.org/10.1117/12.2262881).*
 
-#### Open-Source Hardware
+ Open-Source Hardware
 
 Practiacal low-cost open-source hardware (see e.g. [Pearce 2012](http://doi.org/10.1126/science.1228183), cited by [451 articles](https://scholar.google.com/scholar?um=1&ie=UTF-8&lr&cites=1682268685332266761)) implementation could be inspired for example by
 
@@ -262,3 +262,15 @@ And make the optomechanics open-source as well (especially if you have designed 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/FraunhoferAICOS.png)
 
 *Handheld fundus camera prototypes developed by [https://www.aicos.fraunhofer.pt/en/home.html](Fraunhofer AICOS Portugal) (EyeFundusScope Compact and EyeFundusScope Standard), [David Melo et al. 2019](https://doi.org/10.1007/978-3-030-29196-9_2)*
+
+# Image processing considerations
+
+You in the end would like to design "one-push-of-a-button" device in which the user/operator pushes once a putton, desiderata for the image processing could be:
+
+* automatically find the Purkinje images from the acquired frames (object detection, segmentation)
+
+
+
+* (optional) pupil segmentation to help alignment if the pupil is blocking the crystalline lens Purkinje images? e.g. some YOLO-derivation for pupil detection and segmentation ([https://github.com/shreyaskorde16/Eye-pupil-segmentation?tab=readme-ov-file](Eye pupil segmentation using YOLOv8 on eye images taken from raspberry pi camera))? 
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/2761e3ec-ec71-484e-8cc3-50cb64b79164)
