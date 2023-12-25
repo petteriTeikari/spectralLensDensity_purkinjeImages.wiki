@@ -292,13 +292,13 @@ _intersection with the pupil (AcP) and the 1st Purkinje reflection (PI), image f
 
 ## Edge Hardware
 
-Is Raspberry Pi enough to do the object detection/segmentation? Would you want to add the Google Coral USB accelerator? Or do you wanna build directly on Jetson Nano?
+Is Raspberry Pi enough to do the object detection/segmentation? Would you want to add the Google Coral USB accelerator? [Intel VINO](https://www.intel.com/content/www/us/en/developer/tools/openvino-toolkit/industry.html)? Or do you wanna build directly on Jetson Nano?
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/4b4f7e67-e683-44ff-849b-f368c4d34dc1)
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/fe9bcecb-f844-449e-be8f-fa074bd66d70)
 _~500 USD already with the Nano and RGB + depth camera, [Orbbec Persee N1](https://www.cnx-software.com/2023/12/20/persee-n1-a-modular-camera-computer-based-on-the-nvidia-jetson-nano/)
 
-If you go for Nvidiabased solution, Nvidia maintains a list of compatible camera modules mitigating some guesswork in the camera selection: [Jetson Partner Supported Cameras](https://developer.nvidia.com/embedded/jetson-partner-supported-cameras)
+If you go for Nvidia-based solution, Nvidia maintains a list of compatible camera modules mitigating some guesswork in the camera selection: [Jetson Partner Supported Cameras](https://developer.nvidia.com/embedded/jetson-partner-supported-cameras)
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/85dafd9f-e9dc-4a68-9db4-1282479ee30e)
 
