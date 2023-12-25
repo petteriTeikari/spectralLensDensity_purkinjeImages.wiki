@@ -46,7 +46,7 @@ If you want to start measuring the wavelength-dependency of the intraocular scat
 
 ***(A)** Scale model of the eye ([http://hyperphysics.phy-astr.gsu.edu/](http://hyperphysics.phy-astr.gsu.edu/hbase/vision/eyescal2.html)), **(B)** Main characteristics of Liou-Brennan model eye for each of the ocular surfaces [Pablo Benito Lopez, 2015](https://www.research.manchester.ac.uk/portal/en/theses/measuring-and-modelling-forward-light-scattering-in-the-human-eye(6bcbd5df-0e0b-428d-b250-30db2bb547fc).html).*
 
- Zemax model with proper optomechanical alignment?
+## Zemax model with proper optomechanical alignment?
 
 Might take some optimization to get nicely separated Purkinje Images (see below A for [Pau Santos (2018)](https://upcommons.upc.edu/handle/2117/121192)'s analysis on the relation image size and object distance) with extra set of non-Purkinje reflection possibly occurring (see below B from [Mariana Quelhas Dias Rodrigues Almeida (2012)](https://www.semanticscholar.org/paper/Detection-of-purkinje-images-for-automatic-of-and-Almeida/9e9cf0d52edded3151898e21db6634d98a8b6f9b)). 
 
@@ -72,7 +72,7 @@ At the moment the camera's quantum efficiency is imported with no idea of the ab
 
 _Table 3.2 of the ISO 15004-2:2007 “Limit values for continuous wave instruments”, Group 1 limit values for continuous wave instruments (Table 2, 5.4.1.4 of the ISO 15004-2:2007; Table 2, 5.4.1.6 of the ISO 15004-2:2007)_
 
- Illumination compensation
+## Illumination compensation
 
 You can use the spectral sensitivity (defined either for photon flux or for irradiance) to increase the intensity of wavelengths for which your camera's sensor is less sensitive. For example, our example the sensor Sony IMX252 of FLIR-Blackfly-S-USB3 is the least sensitive to 380 nm (within the range 380-700nm, _see below_)
 
@@ -162,9 +162,13 @@ We could built the setup around the desire for 200ms "pupil-constriction-free" w
 
 The cost of the camera depends on how many wavelengths you want to measure? For example at 10 nm intervals between 400 and 590 nm, you would need to do 20 acquisitions within 200 milliseconds (10 ms per capture), and even a relatively "slow" 100 fps camera such as the 16-bit [pco.edge 4.2](https://www.pco.de/scientific-cameras/pcoedge-42/) would be sufficient for that. And now you could potentially challenge (well validate) the [van de Kraats and van Norren 2007](https://doi.org/10.1364/JOSAA.24.001842) ocular media model, instead of acquiring just a couple of wavelengths and fitting the model to these measurements.
 
+## "Dream setup"
+
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/dreamSetup.png)
 
 ***Dream setup** consists of **1) White light** source with rather flat spectrum at visible range, that can be either coherent source (e.g. [NKT SuperK Compact supercontinuum laser](https://www.nktphotonics.com/lasers-fibers/product/superk-compact-supercontinuum-lasers/), [SPD as .csv](https://raw.githubusercontent.com/petteriTeikari/lightLab/master/database/LightSources/artificial/SuperK_COMPACT_NKT_Photonics_SupercontinuumWhiteLaser_400-2400nm_y-uWperNm.txt), and see also the [EU Galahad](https://galahad-project.eu/) project in which a low-cost supercontinuum source is developed by NKT et al.), or incoherent light source (e.g. [Cermax XL3000 by Excelitas](https://www.excelitas.com/product-category/cermax-xenon), [SPD as .csv](https://raw.githubusercontent.com/petteriTeikari/lightLab/master/database/LightSources/artificial/Cermax_EX300_Xenon300W_200-1100nm_y-mWperNm.txt)), **2)** (Optional) **Neutral density filter** for illumination compensation (e.g. Thorlabs [Electronic Variable Optical Attenuators (VOA), Voltage Controlled & Fiber Coupled](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=10884#ad-image-0), *450 nm* to 600 nm), **3)** Acousto-optical tunable filter (AOTF) for filtering the fiber-delivered white light (e.g. [Gooch & Housego TF550-300-4-6-GH57A](https://gandh.com/product/tf550-300-4-6-gh57a-aotf/), `hbw` = 4 nm), that is driven by RF driver controlled by some "DAQ" solution (e.g. [LabJack T7-Pro](https://labjack.com/products/t7) or [Arduino Zero](https://store.arduino.cc/arduino-zero)), **4)** Some **collimating fiber optics** through a ["semi-circle" mask](https://www.researchgate.net/publication/26294842_Instrument_for_measuring_the_misalignments_of_ocular_surfaces/figures?lo=1) (or not) for easy distinction between 1st and 4th Purkinje image, **5) Fast camera** with good dynamic range. **6** Controlling computer (either desktop, or embedded like [NVIDIA Jetson family](https://www.anandtech.com/show/15070/nvidia-gives-jetson-xavier-a-trim-announces-nanosized-jetson-xavier-nx)), that hopefully runs some automatic visual tracking algorithm for the Purkinje Images for real-time quality control and density/scatter estimation.*
+
+## "Feasible setup"
 
 **More feasible setup**:
 
@@ -178,14 +182,6 @@ Party disco lasers even more inexpensive:
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/1ba72a50-8118-48da-9340-b3a6adae387c)
 _[Φ18mm/0.7in RGB Dot Laser DPSS Parts & TTL Driver Board For Sighting Device Disco DJ Party Projector Stage Lighting Diode Module](https://www.aliexpress.com/item/1005004629078676.html?src=google&src=google&albch=shopping&acnt=897-548-8760&slnk=&plac=&mtctp=&albbt=Google_7_shopping&gclsrc=aw.ds&albagn=888888&ds_e_adid=&ds_e_matchtype=&ds_e_device=c&ds_e_network=x&ds_e_product_group_id=&ds_e_product_id=en1005004629078676&ds_e_product_merchant_id=109155840&ds_e_product_country=FI&ds_e_product_language=en&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=19367072877&albag=&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gclid=CjwKCAiAp5qsBhAPEiwAP0qeJtfvfcN27A9Cyt-su3KfLZotPJ9U6O6ofmLj-qTM9C3M_T90HXiU5BoCxSAQAvD_BwE&aff_fcid=32916f1457704839bd18045926c0a384-1703352392555-03632-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=32916f1457704839bd18045926c0a384-1703352392555-03632-UneMJZVf&terminal_id=3b41293ad2d047e1b3b493ee03f788df&afSmartRedirect=y)_
 
-And remember to at least measure the temperature if not even control it as your wavelengths start to shift as a function of the operating temperature (not just environmental temperature)
-
-![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/20f8e6c8-7382-46b1-8142-b6c63626a489)
-
-_[Understanding LED Internal Thermal Resistance](https://www.digikey.it/it/articles/understanding-led-internal-thermal-resistance), [Preventing Excessive LED Junction Temperature](https://www.digikey.com/en/articles/preventing-excessive-led-junction-temperature), [MechaTronix Calculation of the required LED Cooler Thermal Resistance](https://www.led-heatsink.com/thermal-calculation), [Laser Operation: Temperature Control and Mount Selection](https://www.photonics.com/Articles/Laser_Operation_Temperature_Control_and_Mount/a57161)_
-
-# In practice
-
 Easier to use LEDs that can be switched quickly with some low-cost electronics driving it (e.g. see various [Arduino projects](https://scholar.google.co.uk/scholar?hl=en&as_sdt=0%2C5&q=arduino+visual+stimulator+light+LED&btnG=) such as [Cao et al. 2015](https://doi.org/10.1167/15.1.27) with [TI TLC5940](http://www.ti.com/product/TLC5940?keyMatch=TLC5940&tisearch=Search-EN-everything&usecase=part-number) and [Zimmermann et al. 2020](https://doi.org/10.1101/2020.03.10.986000) with [TI TLC5947 LED driver](http://www.ti.com/product/TLC5947), with open-source software such as [QDSpy](http://qdspy.eulerlab.de/) available. You can use pre-determined neutral density filters per LED (if needed), and narrow the `hbw` with additional interference filters.
 
 ![alt text](https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/master/pics/Zebrafish_Cinema.png)
@@ -196,7 +192,16 @@ Some [options (from 2013)](https://www.dropbox.com/s/j1i7vuyf5lgo9za/arduinoDue_
 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/LED_Drivers.png)
 
- Intraocular light scatter as extra?
+## Temperature control and measurement
+
+And remember to at least measure the temperature if not even control it as your wavelengths start to shift as a function of the operating temperature (not just environmental temperature)
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/20f8e6c8-7382-46b1-8142-b6c63626a489)
+
+_[Understanding LED Internal Thermal Resistance](https://www.digikey.it/it/articles/understanding-led-internal-thermal-resistance), [Preventing Excessive LED Junction Temperature](https://www.digikey.com/en/articles/preventing-excessive-led-junction-temperature), [MechaTronix Calculation of the required LED Cooler Thermal Resistance](https://www.led-heatsink.com/thermal-calculation), [Laser Operation: Temperature Control and Mount Selection](https://www.photonics.com/Articles/Laser_Operation_Temperature_Control_and_Mount/a57161)_
+
+
+# Intraocular light scatter as an extra use case for the same device?
 
 Combination of this ocular media density assessment with the intraocular light measurement by [Pau Santos (2018)](https://upcommons.upc.edu/handle/2117/121192)) (to replace/augment [OCULUS C-Quant from 2005](https://www.oculus.de/en/products/visual-test-equipment/c-quant/highlights/) / [Visiometrics  HD Analyzer](https://www.visiometrics.com/hd-analyzer/) / [Oculus Pentacam Scheimpflug](https://www.aao.org/focalpointssnippetdetail.aspx?id=5b89b5e8-19d4-4e49-9edf-d791ce4497a1)) would be interesting? And if you put effort in making the device as inexpensive and even open-source, it could be used in a lot of photoreception laboratories and low-resource settings routinely if the user experience (UX) is good (as the cost of SS-OCT "gold standard" is quite substantial for non-spectral purposes).
 
@@ -229,7 +234,7 @@ The intraocular light scatter measurement device could be useful in lighting des
 
 ***(A)** Intraocular light scatter in aged population is particularly disabling when driving (see e.g. [van den Berg et al. 2009](https://doi.org/10.3921/joptom.2009.112) and [Ortiz-Peregrina et al. 2020](https://doi.org/10.1371/journal.pone.0227892)), **(B)** It is not always trivial how to even evaluate glare, so you could have a look of the review of current state-of-the-art by [Wienold et al. 2019]() with the basic definitions of architectural lighting glare from [Professional Electricial (2018)](https://professional-electrician.com/technical/the-glare-essentials/), **(C)** Different devices and software for measurement; (above) [LDA LumiDisp Luminance Analyzer](http://www.lumidisp.eu/glare-measurement/) able to carry out [Unified Glare Index (UGR) evaluation](https://www.luxreview.com/2016/10/05/is-that-fitting-ugr19-compliant/), (left-bottom) Raspberry Pi-based luminance meter from [Kruisselbrink et al. 2017](https://doi.org/10.26607/ijsl.v19i1.76), (right-bottom) Veiling glare index measurement with a new yesy system from [Scopatz 2017](https://doi.org/10.1117/12.2262881).*
 
- Open-Source Hardware
+# Open-Source Hardware
 
 Practiacal low-cost open-source hardware (see e.g. [Pearce 2012](http://doi.org/10.1126/science.1228183), cited by [451 articles](https://scholar.google.com/scholar?um=1&ie=UTF-8&lr&cites=1682268685332266761)) implementation could be inspired for example by
 
@@ -284,3 +289,20 @@ _from [Sun et al. 2014](https://doi.org/10.1117/1.OE.53.6.061704)_
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/aa585569-f408-413c-9cd6-db8e893e630e)
 _intersection with the pupil (AcP) and the 1st Purkinje reflection (PI), image from [Pablo Artal](https://pabloartal.blogspot.com/2015/07/achromatic-axis-and-corneal-reflections.html)_
+
+## Edge Hardware
+
+Is Raspberry Pi enough to do the object detection/segmentation? Would you want to add the Google Coral USB accelerator? Or do you wanna build directly on Jetson Nano?
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/4b4f7e67-e683-44ff-849b-f368c4d34dc1)
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/fe9bcecb-f844-449e-be8f-fa074bd66d70)
+_~500 USD already with the Nano and RGB + depth camera, [Orbbec Persee N1](https://www.cnx-software.com/2023/12/20/persee-n1-a-modular-camera-computer-based-on-the-nvidia-jetson-nano/)
+
+If you go for Nvidiabased solution, Nvidia maintains a list of compatible camera modules mitigating some guesswork in the camera selection: [Jetson Partner Supported Cameras](https://developer.nvidia.com/embedded/jetson-partner-supported-cameras)
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/85dafd9f-e9dc-4a68-9db4-1282479ee30e)
+
+For example, E-Con has produced [RGB+NIR cameras](https://www.e-consystems.com/blog/camera/applications/popular-embedded-vision-applications-of-rgb-ir-cameras/) (with [Omnivision ov2312](https://www.ovt.com/products/ov2312/)):
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/ff1544a1-6b55-4d4a-ab38-edd9542195a0)
+
