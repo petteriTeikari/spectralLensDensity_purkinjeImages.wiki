@@ -1,3 +1,13 @@
+# Purkinje Images Primer
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/19bd0f28-33ce-45ae-9a81-5da3ad8cc630)
+
+_Crystalline lens density from the attenuation of 4th image from the 3rd image, ([Cavero et al. 2017: Reminiscing about Jan Evangelista Purkinje: a pioneer of modern experimental physiology](https://doi.org/10.1152/advan.00068.2017))_
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/2cf83ad6-3ce7-4202-9fd0-8d769ff5b848)
+
+_As 4th image is flipped, it is easier to distinguish automatically 3rd and 4th image if the illumination source has some mask (["gobo"](https://en.wikipedia.org/wiki/Gobo_(lighting)) put in between the fiber end and the collimator and some "relay optics"?) like the semicircular one used by Pablo Artal et al. (The Purkinje image shaping model from [Lee et al. 2006 Fake Iris Detection by Using Purkinje Image](https://doi.org/10.1007/11608288_53)_
+
 # Yellowed ocular media in practice
 
 And if you would take out the crystalline lens from aged human eye (done during cataract surgery), the result would look something like this:
@@ -275,28 +285,29 @@ You in the end would like to design "one-push-of-a-button" device in which the u
 * automatically find the Purkinje images from the acquired frames (object detection, segmentation, see some YOLO variants if you had the annotation done with [diffgram](https://www.diffgram.com/) for example, otherwise you could try something more open vocabularish first? e.g. [Maalouf et al. (2023): "Follow Anything: Open-set detection, tracking, and following in real-time"](https://arxiv.org/abs/2308.05737), [Yao et al. 2023: "DetCLIPv2: Scalable Open-Vocabulary Object Detection Pre-training via
 Word-Region Alignment"](https://openaccess.thecvf.com/content/CVPR2023/papers/Yao_DetCLIPv2_Scalable_Open-Vocabulary_Object_Detection_Pre-Training_via_Word-Region_Alignment_CVPR_2023_paper.pdf) or [Matthias Minderer et al. (2023): "Scaling Open-Vocabulary Object Detection"](https://arxiv.org/abs/2306.09683))
 
-![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/7f009d26-8652-4798-a89f-94ca80facdd4)
-_2D object detection and segmentation illustration. Image from [Tabarnero et al. 2006](https://doi.org/10.1364/OE.14.010945)_
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/f4ac2f0f-fe59-4dff-bfba-0aa781a4c593)
+
+_2D object detection (bounding box) and segmentation (pixel-by-pixel mask) illustration. Image from [Tabarnero et al. 2006](https://doi.org/10.1364/OE.14.010945). Note! How 3rd image is always blurrier, and how 4th image is flipped facilitating the automatic segmentation of the 3rd and 4th Purkinje image._
 
 * (optional) if you would have real-time OCT to help with the alignment you could segment in 3D as well:
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/68dffbb9-f914-457f-a378-aa9253d8a86a)
+
 _from [Sun et al. 2014](https://doi.org/10.1117/1.OE.53.6.061704)_
 
-* (optional) pupil segmentation to help alignment if the pupil is blocking the crystalline lens Purkinje images? e.g. some YOLO-derivation for pupil detection and segmentation ([https://github.com/shreyaskorde16/Eye-pupil-segmentation?tab=readme-ov-file](Eye pupil segmentation using YOLOv8 on eye images taken from raspberry pi camera))? 
+* (optional) pupil segmentation to help alignment if the pupil is blocking the crystalline lens Purkinje images? e.g. some YOLO-derivation for pupil detection and segmentation? 
 
-![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/2761e3ec-ec71-484e-8cc3-50cb64b79164)
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/09b7367b-2283-4116-92df-f5247624346d)
 
-![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/aa585569-f408-413c-9cd6-db8e893e630e)
-_intersection with the pupil (AcP) and the 1st Purkinje reflection (PI), image from [Pablo Artal](https://pabloartal.blogspot.com/2015/07/achromatic-axis-and-corneal-reflections.html)_
+_(left) https://github.com/shreyaskorde16/Eye-pupil-segmentation, (right) intersection with the pupil (AcP) and the 1st Purkinje reflection (PI), image from [Pablo Artal](https://pabloartal.blogspot.com/2015/07/achromatic-axis-and-corneal-reflections.html)_
 
 ## Edge Hardware
 
 Is Raspberry Pi enough to do the object detection/segmentation? Would you want to add the Google Coral USB accelerator? [Intel VINO](https://www.intel.com/content/www/us/en/developer/tools/openvino-toolkit/industry.html)? Or do you wanna build directly on Jetson Nano?
 
-![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/4b4f7e67-e683-44ff-849b-f368c4d34dc1)
-![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/fe9bcecb-f844-449e-be8f-fa074bd66d70)
-_~500 USD already with the Nano and RGB + depth camera, [Orbbec Persee N1](https://www.cnx-software.com/2023/12/20/persee-n1-a-modular-camera-computer-based-on-the-nvidia-jetson-nano/)
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/5c9874b0-a321-487e-bbb6-8c9bc110d6eb)
+
+_~500 USD already with the Nano and RGB + depth camera, [Orbbec Persee N1](https://www.cnx-software.com/2023/12/20/persee-n1-a-modular-camera-computer-based-on-the-nvidia-jetson-nano/)_
 
 If you go for Nvidia-based solution, Nvidia maintains a list of compatible camera modules mitigating some guesswork in the camera selection: [Jetson Partner Supported Cameras](https://developer.nvidia.com/embedded/jetson-partner-supported-cameras)
 
