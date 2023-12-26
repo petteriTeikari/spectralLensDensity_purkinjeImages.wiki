@@ -8,6 +8,10 @@ _Crystalline lens density from the attenuation of 4th image from the 3rd image, 
 
 _As 4th image is flipped, it is easier to distinguish automatically 3rd and 4th image if the illumination source has some mask (["gobo"](https://en.wikipedia.org/wiki/Gobo_(lighting)) put in between the fiber end and the collimator and some "relay optics"?) like the semicircular one used by Pablo Artal et al. (The Purkinje image shaping model from [Lee et al. 2006 Fake Iris Detection by Using Purkinje Image](https://doi.org/10.1007/11608288_53)_
 
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/68dffbb9-f914-457f-a378-aa9253d8a86a)
+
+_3D Purkinje Images from OCT, from [Sun et al. 2014](https://doi.org/10.1117/1.OE.53.6.061704)_
+
 # Yellowed ocular media in practice
 
 And if you would take out the crystalline lens from aged human eye (done during cataract surgery), the result would look something like this:
@@ -288,12 +292,6 @@ Word-Region Alignment"](https://openaccess.thecvf.com/content/CVPR2023/papers/Ya
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/f4ac2f0f-fe59-4dff-bfba-0aa781a4c593)
 
 _2D object detection (bounding box) and segmentation (pixel-by-pixel mask) illustration. Image from [Tabarnero et al. 2006](https://doi.org/10.1364/OE.14.010945). Note! How 3rd image is always blurrier, and how 4th image is flipped facilitating the automatic segmentation of the 3rd and 4th Purkinje image._
-
-* (optional) if you would have real-time OCT to help with the alignment you could segment in 3D as well:
-
-![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/68dffbb9-f914-457f-a378-aa9253d8a86a)
-
-_from [Sun et al. 2014](https://doi.org/10.1117/1.OE.53.6.061704)_
 
 * (optional) pupil segmentation to help alignment if the pupil is blocking the crystalline lens Purkinje images? e.g. some YOLO-derivation for pupil detection and segmentation? 
 
