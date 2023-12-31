@@ -315,3 +315,12 @@ For example, E-Con has produced [RGB+NIR cameras](https://www.e-consystems.com/b
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/ff1544a1-6b55-4d4a-ab38-edd9542195a0)
 
+Or if you want to take the **MCU route**, you could try something on ESP32? e.g. [Memento](https://www.cnx-software.com/2023/12/27/memento-esp32-s3-circuitpython-arduino-programmable-diy-camera-module/) (Priced at $34.95, the MEMENTO Camera Board is now available for purchase on [Adafruit’s website](https://www.adafruit.com/product/5420).)
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/8c4d141c-37b9-4c65-b02a-f5285161f2de)
+
+Or [something cheaper](https://www.smart-prototyping.com/ESP32-Camera-Development-Board-OV2640)
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/1cff31f4-5694-4c37-8315-0e213d9d9c88)
+
+See e.g. [Howard and Irvin 2023: "ESP32: QEMU Emulation within a Docker Container"](https://arxiv.org/abs/2303.10204) and [TinyML: Machine Learning on ESP32 with MicroPython](https://dev.to/tkeyo/tinyml-machine-learning-on-esp32-with-micropython-38a6) for some more on the ESP32.
