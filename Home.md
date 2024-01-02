@@ -323,4 +323,7 @@ Or [something cheaper](https://www.smart-prototyping.com/ESP32-Camera-Developmen
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/1cff31f4-5694-4c37-8315-0e213d9d9c88)
 
-See e.g. [Howard and Irvin 2023: "ESP32: QEMU Emulation within a Docker Container"](https://arxiv.org/abs/2303.10204) and [TinyML: Machine Learning on ESP32 with MicroPython](https://dev.to/tkeyo/tinyml-machine-learning-on-esp32-with-micropython-38a6) for some more on the ESP32.
+See e.g. [Howard and Irvin 2023: "ESP32: QEMU Emulation within a Docker Container"](https://arxiv.org/abs/2303.10204) and [TinyML: Machine Learning on ESP32 with MicroPython](https://dev.to/tkeyo/tinyml-machine-learning-on-esp32-with-micropython-38a6), [Let Us Create Multiple IoT Device Controller Using AWS, ESP32 And C#](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4431206), [ESP32-CAM Camera](https://doi.org/10.1007/978-1-4842-9376-8_11), [Performance Evaluation of C/C++, MicroPython, Rust and TinyGo Programming Languages on ESP32 Microcontroller](https://doi.org/10.3390/electronics12010143), [TinyML: Analysis of Xtensa LX6 microprocessor for Neural Network Applications by ESP32 SoC](https://arxiv.org/abs/2106.10652), [Microcontrollers on the Edge – Is ESP32 with Camera Ready for Machine Learning?](https://doi.org/10.1007/978-3-030-51935-3_23) and [Spying On The ESP32's GPIO | Hackaday](https://hackaday.com/2024/01/01/spying-on-the-esp32s-gpio/) for some more on the ESP32.
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/dcde38e8-eda2-434f-bd67-200783c1f98c)
+_[Revolutionize Your ESP32 Projects with Live GPIO Pin Monitoring!](https://youtu.be/UxkOosaNohU?si=MpSQEVdOMssgAJhF)_
