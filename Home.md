@@ -303,6 +303,8 @@ _(left) https://github.com/shreyaskorde16/Eye-pupil-segmentation, (right) inters
 
 Is Raspberry Pi enough to do the object detection/segmentation? Would you want to add the Google Coral USB accelerator? [Intel VINO](https://www.intel.com/content/www/us/en/developer/tools/openvino-toolkit/industry.html)? Or do you wanna build directly on Jetson Nano?
 
+### Nvidia Jetson Nano
+
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/5c9874b0-a321-487e-bbb6-8c9bc110d6eb)
 
 _~500 USD already with the Nano and RGB + depth camera, [Orbbec Persee N1](https://www.cnx-software.com/2023/12/20/persee-n1-a-modular-camera-computer-based-on-the-nvidia-jetson-nano/)_
@@ -315,6 +317,8 @@ For example, E-Con has produced [RGB+NIR cameras](https://www.e-consystems.com/b
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/ff1544a1-6b55-4d4a-ab38-edd9542195a0)
 
+### Microcontroller (e.g. ESP32)
+
 Or if you want to take the **MCU route**, you could try something on ESP32? e.g. [Memento](https://www.cnx-software.com/2023/12/27/memento-esp32-s3-circuitpython-arduino-programmable-diy-camera-module/) (Priced at $34.95, the MEMENTO Camera Board is now available for purchase on [Adafruit’s website](https://www.adafruit.com/product/5420).)
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/8c4d141c-37b9-4c65-b02a-f5285161f2de)
@@ -323,7 +327,17 @@ Or [something cheaper](https://www.smart-prototyping.com/ESP32-Camera-Developmen
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/1cff31f4-5694-4c37-8315-0e213d9d9c88)
 
-See e.g. [Howard and Irvin 2023: "ESP32: QEMU Emulation within a Docker Container"](https://arxiv.org/abs/2303.10204) and [TinyML: Machine Learning on ESP32 with MicroPython](https://dev.to/tkeyo/tinyml-machine-learning-on-esp32-with-micropython-38a6), [Let Us Create Multiple IoT Device Controller Using AWS, ESP32 And C#](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4431206), [ESP32-CAM Camera](https://doi.org/10.1007/978-1-4842-9376-8_11), [Performance Evaluation of C/C++, MicroPython, Rust and TinyGo Programming Languages on ESP32 Microcontroller](https://doi.org/10.3390/electronics12010143), [TinyML: Analysis of Xtensa LX6 microprocessor for Neural Network Applications by ESP32 SoC](https://arxiv.org/abs/2106.10652), [Microcontrollers on the Edge – Is ESP32 with Camera Ready for Machine Learning?](https://doi.org/10.1007/978-3-030-51935-3_23) and [Spying On The ESP32's GPIO | Hackaday](https://hackaday.com/2024/01/01/spying-on-the-esp32s-gpio/) for some more on the ESP32.
+See e.g. 
+
+* [Howard and Irvin 2023: "ESP32: QEMU Emulation within a Docker Container"](https://arxiv.org/abs/2303.10204)
+* [TinyML: Machine Learning on ESP32 with MicroPython](https://dev.to/tkeyo/tinyml-machine-learning-on-esp32-with-micropython-38a6)
+* [Let Us Create Multiple IoT Device Controller Using AWS, ESP32 And C#](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4431206)
+* [ESP32-CAM Camera](https://doi.org/10.1007/978-1-4842-9376-8_11)
+* [Performance Evaluation of C/C++, MicroPython, Rust and TinyGo Programming Languages on ESP32 Microcontroller](https://doi.org/10.3390/electronics12010143)
+* [TinyML: Analysis of Xtensa LX6 microprocessor for Neural Network Applications by ESP32 SoC](https://arxiv.org/abs/2106.10652)
+* [Microcontrollers on the Edge – Is ESP32 with Camera Ready for Machine Learning?](https://doi.org/10.1007/978-3-030-51935-3_23)
+* [Spying On The ESP32's GPIO | Hackaday](https://hackaday.com/2024/01/01/spying-on-the-esp32s-gpio/) for some more on the ESP32.
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/dcde38e8-eda2-434f-bd67-200783c1f98c)
+
 _[Revolutionize Your ESP32 Projects with Live GPIO Pin Monitoring!](https://youtu.be/UxkOosaNohU?si=MpSQEVdOMssgAJhF)_
