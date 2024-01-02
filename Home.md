@@ -268,6 +268,10 @@ Or take inspiration from "Arduino Ophthalmology" and visual neurosciences applic
 
 ***(A)** Pupillary Light Reflex (PLR) study with Arduino-driven illumination by [González et al. 2017](https://doi.org/10.1109/CONIELECOMP.2017.7891817), **(B)** Arduino-based design for low-cost pattern electroretinography (ERG) from [McInturff and Buchser 2015](http://doi.org/10.1515/bmt-2015-0042) (see also [Pradhikari et al. 2019](https://doi.org/10.1016/j.visres.2019.08.007)'s system with Arduino for melanopsin-dependent white noise ERG), **(C)** Arduino used for trigger pulses, with its better real-time performance over the mini PC (NUC), in the low-cost Optical Coherence Tomography (OCT) system by [Kim et al. 2018](https://dx.doi.org/10.1364%2FBOE.9.001232), [Song et al. 2019](https://doi.org/10.1167/tvst.8.3.61)*
 
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/1d88df8b-545a-4f7c-92c3-a34269bffe55)
+
+_[Zandi et al. 2021: "PupilEXT: Flexible Open-Source Platform for High-Resolution Pupillometry in Vision Research"](https://doi.org/10.3389/fnins.2021.676220)_
+
 And make the optomechanics open-source as well (especially if you have designed the system with Zemax [OpticsBuilder](https://www.zemax.com/products/opticsbuilder) :P). Take inspiration from the projects shown below:
 
 ![alt text](https://raw.githubusercontent.com/petteriTeikari/spectralLensDensity_purkinjeImages/master/figures/OIO.png)
@@ -293,11 +297,19 @@ Word-Region Alignment"](https://openaccess.thecvf.com/content/CVPR2023/papers/Ya
 
 _2D object detection (bounding box) and segmentation (pixel-by-pixel mask) illustration. Image from [Tabarnero et al. 2006](https://doi.org/10.1364/OE.14.010945). Note! How 3rd image is always blurrier, and how 4th image is flipped facilitating the automatic segmentation of the 3rd and 4th Purkinje image._
 
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/88d8a2c5-e754-4cb9-9ae8-9355b69e61fb)
+
+_[Maquiling et al. 2023: "V-ir-Net: A Novel Neural Network for Pupil and Corneal Reflection Detection trained on Simulated Light Distributions"](https://doi.org/10.1145/3565066.3608690)_
+
 * (optional) pupil segmentation to help alignment if the pupil is blocking the crystalline lens Purkinje images? e.g. some YOLO-derivation for pupil detection and segmentation? 
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/09b7367b-2283-4116-92df-f5247624346d)
 
 _(left) https://github.com/shreyaskorde16/Eye-pupil-segmentation, (right) intersection with the pupil (AcP) and the 1st Purkinje reflection (PI), image from [Pablo Artal](https://pabloartal.blogspot.com/2015/07/achromatic-axis-and-corneal-reflections.html)_
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/0c69830a-aed8-494d-9b6a-e981391f9c15)
+
+_[Maquiling et al. (Nov 2023): "Zero-Shot Segmentation of Eye Features Using the Segment Anything Model (SAM)"](https://arxiv.org/abs/2311.08077)_
 
 ## Edge Hardware
 
