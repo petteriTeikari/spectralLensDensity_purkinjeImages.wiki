@@ -329,6 +329,11 @@ For example, E-Con has produced [RGB+NIR cameras](https://www.e-consystems.com/b
 
 ![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/ff1544a1-6b55-4d4a-ab38-edd9542195a0)
 
+[Arducam KingKong](https://www.cnx-software.com/2024/03/14/arducam-kingkong-raspberry-pi-cm4-based-edge-ai-camera-with-global-shutter-sensor-myriad-x-ai-accelerator/) – A Raspberry Pi CM4-based Edge AI camera with global shutter sensor, Myriad X AI accelerator
+
+![image](https://github.com/petteriTeikari/spectralLensDensity_purkinjeImages/assets/1060514/223df1e7-01e4-4009-9226-0073a38d80d8)
+
+
 ### Microcontroller (e.g. ESP32)
 
 Or if you want to take the **MCU route**, you could try something on ESP32? e.g. [Memento](https://www.cnx-software.com/2023/12/27/memento-esp32-s3-circuitpython-arduino-programmable-diy-camera-module/) (Priced at $34.95, the MEMENTO Camera Board is now available for purchase on [Adafruit’s website](https://www.adafruit.com/product/5420).)
